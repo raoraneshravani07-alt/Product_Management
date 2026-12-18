@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.assignment.productorders.CategoryDataInitializerTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.048 s -- in com.assignment.productorders.CategoryDataInitializerTest
